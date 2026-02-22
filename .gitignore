@@ -1,0 +1,13 @@
+# Bỏ qua dữ liệu nặng
+dataset/
+data/
+*.npy
+*.tif
+*.h5
+
+# Bỏ qua các file rác của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua trọng số mô hình quá nặng
+*.pth
